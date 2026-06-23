@@ -225,18 +225,32 @@
 //     }
 // }console.log(a)
 
+
+
 // 16.Check Armstrong (narcissistic) number  
 // Task: For a positive integer, check if the sum of each digit raised to the power of the number of digits equals the number. Use loops and if‑else.
 // Example: 153 → 1^3 + 5^3 + 3^3 = 153 → true
 
-// n = Number(prompt("enter n"))
-//  t = n;
-//  A = 0;
-//  count = 0;
 
-//  for(t; t>0; ){
-//     r  = t%10;
-//  }
+// n=153
+// temp=n
+// count=0
+// while(temp>0){
+//     count++
+//     temp=parseInt(temp/10)
+// }
+// temp=n
+// sum=0
+// while(temp>0){
+//     r=temp%10
+//     sum=sum+r**count
+//     temp=parseInt(temp/10)
+// }if(sum==n){
+//     console.log("Armstrong number")
+// }else{
+//     console.log("Not a Armstrong number")
+// }
+
 
 
 
